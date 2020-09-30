@@ -1,4 +1,4 @@
-``# Clone the repository from GitHub
+```# Clone the repository from GitHub
 git clone https://github.com/rstudio/shiny-server.git
 
 # Get into a temporary directory in which we'll build the project
@@ -30,4 +30,4 @@ sudo make install
 # Install default config file
 sudo mkdir -p /etc/shiny-server
 sudo cp ../config/default.config /etc/shiny-server/shiny-server.conf
-``
+```
